@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Mystic Vibe - Wedding & Pre-Wedding Services | Premium Banquet Venue Noida</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Mystic Vibe Wedding Services, Pre-Wedding Events Noida, Haldi Ceremony, Sangeet Night, Wedding Venue Sector 122" name="keywords">
+    <meta content="Explore our comprehensive wedding and pre-wedding services at Mystic Vibe. From Roka and Mehendi to Sangeet and the Grand Wedding, we create magical celebrations." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Playfair+Display:wght@500&family=Work+Sans&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    
+    <style>
+        .service-detail-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('img/hero-slider-1.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .service-item {
+            background: white;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border: 1px solid #dee2e6;
+            height: 100%;
+        }
+        
+        .service-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+        
+        .package-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            border: 1px solid #dee2e6;
+            height: 100%;
+            position: relative;
+        }
+        
+        .package-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+        
+        .package-card.popular {
+            border: 2px solid var(--primary);
+            background: linear-gradient(145deg, white, #fff9f5);
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: #212529;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 5px 15px rgba(247, 106, 26, 0.3);
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            cursor: pointer;
+            height: 250px;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .timeline-section {
+            background: linear-gradient(145deg, #f8f9fa, white);
+        }
+        
+        .timeline-item {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            height: 100%;
+            border-left: 4px solid var(--primary);
+            transition: all 0.3s ease;
+        }
+        
+        .timeline-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border: 1px solid #dee2e6;
+        }
+        
+        .testimonial-card i {
+            color: var(--primary);
+            opacity: 0.3;
+        }
+        
+        .faq-item {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid var(--primary);
+        }
+        
+        .faq-item h5 {
+            margin-bottom: 10px;
+            color: #212529;
+        }
+        
+        .faq-item p {
+            margin-bottom: 0;
+            color: #6c757d;
+        }
+        
+        .stat-item {
+            background: white;
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .stat-item i {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, #ff8c5a 100%);
+            color: white;
+            padding: 80px 0;
+        }
+        
+        .contact-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border: 1px solid #dee2e6;
+            height: 100%;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+        
+        .contact-card i {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-light sticky-top p-0">
+        <nav class="navbar navbar-expand-lg navbar-light p-0">
+            <a href="index.html" class="navbar-brand bg-primary py-4 px-5 me-0">
+                <h1 class="mb-0"><i class="bi bi-stars"></i> Mystic Vibe</h1>
+            </a>
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse p-3" id="navbarCollapse">
+                <div class="navbar-nav mx-auto">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="service.html" class="nav-item nav-link active">Services</a>
+                    <a href="price.html" class="nav-item nav-link">Packages</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Explore</a>
+                        <div class="dropdown-menu bg-light mt-2">
+                            <a href="gallery.html" class="dropdown-item">Photo Gallery</a>
+                            <a href="testimonial.html" class="dropdown-item">Testimonials</a>
+                            <a href="404.html" class="dropdown-item">Venue Layout</a>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+                <div class="d-flex">
+                    <a class="btn btn-primary btn-sm-square me-3" href="https://www.facebook.com/MysticVibeNoida" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-primary btn-sm-square me-3" href="https://www.instagram.com/mysticvibebanquetnoida122" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a class="btn btn-primary btn-sm-square" href="https://www.linkedin.com/company/mysticvibe" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Hero Section with Breadcrumb -->
+    <div class="service-detail-header">
+        <div class="container text-center py-5">
+            <h1 class="display-1 animated slideInLeft text-white">Wedding & Pre-Wedding</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center animated slideInLeft mb-0">
+                    <li class="breadcrumb-item"><a class="text-primary" href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a class="text-primary" href="service.html">Services</a></li>
+                    <li class="breadcrumb-item active text-white" aria-current="page">Wedding & Pre-Wedding</li>
+                </ol>
+            </nav>
+            <p class="mt-4 col-lg-6 mx-auto text-white fs-5">From the first roka to the grand reception, every moment of your journey deserves to be magical.</p>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- Service Introduction -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.2s">
+                    <h1 class="font-dancing-script text-primary">Your Love Story</h1>
+                    <h1 class="mb-4">Begin Your Forever at Mystic Vibe</h1>
+                    <p class="mb-4">Your wedding day is the beginning of your most beautiful chapter. At Mystic Vibe, we understand the sanctity and joy of this journey. From intimate family gatherings for the roka to grand celebrations with hundreds of guests, our versatile spaces transform to match your vision.</p>
+                    
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="feature-icon bg-primary flex-shrink-0">
+                            <i class="fa fa-heart text-dark fa-2x"></i>
+                        </div>
+                        <div class="ms-4">
+                            <h5 class="mb-1">Personalized Rituals</h5>
+                            <p class="mb-0 text-muted">Every ceremony tailored to your traditions</p>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="feature-icon bg-primary flex-shrink-0">
+                            <i class="fa fa-camera text-dark fa-2x"></i>
+                        </div>
+                        <div class="ms-4">
+                            <h5 class="mb-1">Picture-Perfect Backdrops</h5>
+                            <p class="mb-0 text-muted">Stunning decor for unforgettable memories</p>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="feature-icon bg-primary flex-shrink-0">
+                            <i class="fa fa-utensils text-dark fa-2x"></i>
+                        </div>
+                        <div class="ms-4">
+                            <h5 class="mb-1">Exquisite Catering</h5>
+                            <p class="mb-0 text-muted">Multi-cuisine menus crafted by master chefs</p>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="btn btn-primary btn-lg px-5 py-3 mt-3">Start Planning</a>
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.4s">
+                    <img class="img-fluid rounded-3 shadow" src="img/about.jpg" alt="Wedding Couple">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service Introduction End -->
+
+
+    <!-- Services Included -->
+    <div class="container-fluid py-5 bg-light">
+        <div class="container">
+            <div class="text-center wow fadeIn" data-wow-delay="0.2s">
+                <h1 class="font-dancing-script text-primary">The Journey</h1>
+                <h1 class="mb-5">Every Celebration, Beautifully Curated</h1>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="service-item p-4 text-center">
+                        <img class="img-fluid mb-3" src="img/haircut.png" alt="Roka Ceremony" style="height: 100px; width: 100px;">
+                        <h4>Roka Ceremony</h4>
+                        <p class="text-muted small">Begin your journey with an intimate roka ceremony in our elegantly decorated spaces.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.2s">
+                    <div class="service-item p-4 text-center">
+                        <img class="img-fluid mb-3" src="img/makeup.png" alt="Engagement" style="height: 60px;">
+                        <h4>Engagement</h4>
+                        <p class="text-muted small">Celebrate your commitment with a glamorous engagement ceremony.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="service-item p-4 text-center">
+                        <img class="img-fluid mb-3" src="img/manicure.png" alt="Tilak" style="height: 60px;">
+                        <h4>Tilak Ceremony</h4>
+                        <p class="text-muted small">Traditional tilak ceremonies with authentic setups honoring age-old customs.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="service-item p-4 text-center">
+                        <img class="img-fluid mb-3" src="img/pedicure.png" alt="Haldi" style="height: 60px;">
+                        <h4>Haldi Ceremony</h4>
+                        <p class="text-muted small">Vibrant yellow-themed setups with fresh floral decorations.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="service-item p-4 text-center">
+                        <img class="img-fluid mb-3" src="img/massage.png" alt="Mehendi" style="height: 60px;">
+                        <h4>Mehendi Ceremony</h4>
+                        <p class="text-muted small">Colorful, folk-inspired setups with comfortable floor seating.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.6s">
+                    <div class="service-item p-4 text-center">
+                        <img class="img-fluid mb-3" src="img/skin-care.png" alt="Sangeet" style="height: 60px;">
+                        <h4>Sangeet Night</h4>
+                        <p class="text-muted small">High-energy sangeet with professional sound and dynamic lighting.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.7s">
+                    <div class="service-item p-4 text-center">
+                        <img class="img-fluid mb-3" src="img/price-1.jpg" alt="Cocktail" style="height: 60px; width: 60px; object-fit: cover; border-radius: 50%;">
+                        <h4>Cocktail Party</h4>
+                        <p class="text-muted small">Modern, chic setups with ambient lighting and lounge seating.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.8s">
+                    <div class="service-item p-4 text-center">
+                        <img class="img-fluid mb-3" src="img/price-2.jpg" alt="Wedding" style="height: 60px; width: 60px; object-fit: cover; border-radius: 50%;">
+                        <h4>Wedding & Reception</h4>
+                        <p class="text-muted small">Grand ceremonies with elaborate mandaps and elegant receptions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Services Included End -->
+
+
+    <!-- Gallery Grid -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="text-center wow fadeIn" data-wow-delay="0.2s">
+                <h1 class="font-dancing-script text-primary">Memories</h1>
+                <h1 class="mb-5">Moments from Real Weddings</h1>
+            </div>
+            <div class="row g-3">
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="gallery-item">
+                        <img src="img/gallery-1.jpg" class="img-fluid" alt="Wedding Decoration">
+                        <div class="gallery-overlay">
+                            <a href="img/gallery-1.jpg" class="btn btn-light btn-lg-square" data-lightbox="wedding"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.2s">
+                    <div class="gallery-item">
+                        <img src="img/gallery-2.jpg" class="img-fluid" alt="Haldi Ceremony">
+                        <div class="gallery-overlay">
+                            <a href="img/gallery-2.jpg" class="btn btn-light btn-lg-square" data-lightbox="wedding"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="gallery-item">
+                        <img src="img/gallery-3.jpg" class="img-fluid" alt="Sangeet Night">
+                        <div class="gallery-overlay">
+                            <a href="img/gallery-3.jpg" class="btn btn-light btn-lg-square" data-lightbox="wedding"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="gallery-item">
+                        <img src="img/gallery-4.jpg" class="img-fluid" alt="Mehendi Ceremony">
+                        <div class="gallery-overlay">
+                            <a href="img/gallery-4.jpg" class="btn btn-light btn-lg-square" data-lightbox="wedding"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="gallery-item">
+                        <img src="img/gallery-5.jpg" class="img-fluid" alt="Wedding Reception">
+                        <div class="gallery-overlay">
+                            <a href="img/gallery-5.jpg" class="btn btn-light btn-lg-square" data-lightbox="wedding"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.6s">
+                    <div class="gallery-item">
+                        <img src="img/gallery-6.jpg" class="img-fluid" alt="Wedding Mandap">
+                        <div class="gallery-overlay">
+                            <a href="img/gallery-6.jpg" class="btn btn-light btn-lg-square" data-lightbox="wedding"><i class="fa fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="gallery.html" class="btn btn-outline-primary px-4 py-2">View Full Gallery</a>
+            </div>
+        </div>
+    </div>
+    <!-- Gallery End -->
+
+
+    <!-- Pricing Packages -->
+    <div class="container-fluid py-5 bg-light">
+        <div class="container">
+            <div class="text-center wow fadeIn" data-wow-delay="0.2s">
+                <h1 class="font-dancing-script text-primary">Packages</h1>
+                <h1 class="mb-5">Choose Your Perfect Wedding Package</h1>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="package-card">
+                        <h3 class="mb-4">Intimate</h3>
+                        <div class="display-4 text-primary mb-4">₹50k+</div>
+                        <p class="mb-4">Perfect for small family gatherings</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Up to 100 guests</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Basic decor</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Veg catering</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>4 hours hall usage</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-primary w-100 py-2">Book Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="package-card popular">
+                        <div class="popular-badge">MOST POPULAR</div>
+                        <h3 class="mb-4">Grand</h3>
+                        <div class="display-4 text-primary mb-4">₹1.5L+</div>
+                        <p class="mb-4">The complete wedding experience</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Up to 300 guests</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Premium themed decor</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Veg/Non-veg buffet</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>8 hours hall usage</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>DJ & sound system</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary w-100 py-2">Book Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="package-card">
+                        <h3 class="mb-4">Luxury</h3>
+                        <div class="display-4 text-primary mb-4">₹3L+</div>
+                        <p class="mb-4">The ultimate royal treatment</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>500+ guests</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Luxury floral decor</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Multi-cuisine live counters</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>12 hours hall usage</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i>Premium DJ & lighting</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-primary w-100 py-2">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Packages End -->
+
+
+    <!-- Testimonials Carousel -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="text-center wow fadeIn" data-wow-delay="0.2s">
+                <h1 class="font-dancing-script text-primary">Love Stories</h1>
+                <h1 class="mb-5">What Couples Say About Us</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel wow fadeIn" data-wow-delay="0.3s">
+                <div class="testimonial-card">
+                    <i class="fa fa-quote-left fa-3x mb-3"></i>
+                    <p class="mb-4">We booked Mystic Vibe for our daughter's wedding. From the Haldi to the Reception, every moment was perfectly executed. The team took care of every single detail.</p>
+                    <div class="d-flex align-items-center">
+                        <img src="img/testimonial-1.jpg" class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;" alt="">
+                        <div>
+                            <h5 class="mb-1">Suresh Gupta</h5>
+                            <p class="text-primary mb-0">Wedding Client</p>
+                            <div class="mt-1">
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fa fa-quote-left fa-3x mb-3"></i>
+                    <p class="mb-4">Our engagement ceremony at Mystic Vibe was picture-perfect. The floral decorations were stunning, the lighting created such a romantic ambiance.</p>
+                    <div class="d-flex align-items-center">
+                        <img src="img/testimonial-2.jpg" class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;" alt="">
+                        <div>
+                            <h5 class="mb-1">Amit & Priya</h5>
+                            <p class="text-primary mb-0">Engagement</p>
+                            <div class="mt-1">
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fa fa-quote-left fa-3x mb-3"></i>
+                    <p class="mb-4">The sangeet night was absolutely amazing! The sound system was perfect, the lighting created a party atmosphere, and our families had the best time.</p>
+                    <div class="d-flex align-items-center">
+                        <img src="img/testimonial-3.jpg" class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;" alt="">
+                        <div>
+                            <h5 class="mb-1">Neha & Rahul</h5>
+                            <p class="text-primary mb-0">Sangeet Night</p>
+                            <div class="mt-1">
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fa fa-quote-left fa-3x mb-3"></i>
+                    <p class="mb-4">The team understood all our requirements perfectly. The mehendi setup was beautiful and all our guests enjoyed the traditional folk atmosphere.</p>
+                    <div class="d-flex align-items-center">
+                        <img src="img/testimonial-4.jpg" class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;" alt="">
+                        <div>
+                            <h5 class="mb-1">Priyanka Sharma</h5>
+                            <p class="text-primary mb-0">Mehendi Ceremony</p>
+                            <div class="mt-1">
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                                <i class="fa fa-star text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonials End -->
+
+
+    <!-- FAQ Section -->
+    <div class="container-fluid py-5 bg-light">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5 wow fadeIn" data-wow-delay="0.2s">
+                    <h1 class="font-dancing-script text-primary">FAQs</h1>
+                    <h1 class="mb-4">Frequently Asked Questions</h1>
+                    <p class="mb-4">Have questions about wedding planning at Mystic Vibe? Find answers to common queries below, or reach out to our team for personalized assistance.</p>
+                    <a href="contact.html" class="btn btn-primary px-4 py-2">Ask Us Anything</a>
+                </div>
+                <div class="col-lg-7 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="faq-item">
+                        <h5><i class="fa fa-question-circle text-primary me-2"></i> What is the capacity for wedding events?</h5>
+                        <p class="mb-0">Our main hall can accommodate up to 500 guests for weddings, with additional space for pre-wedding events. We can also arrange separate areas for different ceremonies.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h5><i class="fa fa-question-circle text-primary me-2"></i> Do you provide in-house catering?</h5>
+                        <p class="mb-0">Yes, we have an in-house kitchen led by master chefs specializing in multi-cuisine menus including North Indian, South Indian, Chinese, and Continental options.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h5><i class="fa fa-question-circle text-primary me-2"></i> Can we bring our own decorators?</h5>
+                        <p class="mb-0">While we have our own award-winning decor team, we're happy to work with external decorators subject to coordination with our venue team.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h5><i class="fa fa-question-circle text-primary me-2"></i> Is there a bridal suite available?</h5>
+                        <p class="mb-0">Yes, we have a luxurious bridal suite where the bride and her party can relax, get ready, and change between ceremonies.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h5><i class="fa fa-question-circle text-primary me-2"></i> How far in advance should we book?</h5>
+                        <p class="mb-0">For wedding dates, we recommend booking at least 3-6 months in advance, especially during peak wedding season (October-February).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FAQ End -->
+
+
+    <!-- Stats Section -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="stat-item">
+                        <i class="fa fa-calendar-alt fa-4x"></i>
+                        <h1 class="display-5 mb-0" data-toggle="counter-up">120</h1>
+                        <p class="mb-0 fw-bold">Weddings Hosted</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="stat-item">
+                        <i class="fa fa-users fa-4x"></i>
+                        <h1 class="display-5 mb-0" data-toggle="counter-up">8500</h1>
+                        <p class="mb-0 fw-bold">Happy Guests</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="stat-item">
+                        <i class="fa fa-heart fa-4x"></i>
+                        <h1 class="display-5 mb-0" data-toggle="counter-up">50</h1>
+                        <p class="mb-0 fw-bold">Pre-Wedding Events</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeIn" data-wow-delay="0.7s">
+                    <div class="stat-item">
+                        <i class="fa fa-star fa-4x"></i>
+                        <h1 class="display-5 mb-0" data-toggle="counter-up">4.9</h1>
+                        <p class="mb-0 fw-bold">Average Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Stats End -->
+
+
+    <!-- Contact Info Cards -->
+    <div class="container-fluid py-5 bg-light">
+        <div class="container">
+            <div class="text-center wow fadeIn" data-wow-delay="0.2s">
+                <h1 class="font-dancing-script text-primary">Get In Touch</h1>
+                <h1 class="mb-5">Ready to Plan Your Dream Wedding?</h1>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="contact-card">
+                        <i class="fa fa-map-marker-alt fa-4x"></i>
+                        <h4>Visit Us</h4>
+                        <p class="mb-0">PK - 57, Gate no. 1,</p>
+                        <p class="mb-0">Sector 122, Noida,</p>
+                        <p>UP 201316</p>
+                        <a href="https://maps.google.com/?q=PK-57+Sector+122+Noida" target="_blank" class="btn btn-outline-primary mt-3">Get Directions</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="contact-card">
+                        <i class="fa fa-phone-alt fa-4x"></i>
+                        <h4>Call Us</h4>
+                        <p class="mb-0">+91 9899 873711 (Booking)</p>
+                        <p class="mb-3">+91 9899 873711 (Events)</p>
+                        <a href="tel:+919899873711" class="btn btn-outline-primary mt-3">Call Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="contact-card">
+                        <i class="fa fa-envelope fa-4x"></i>
+                        <h4>Email Us</h4>
+                        <p class="mb-0">info@mysticvibe.in</p>
+                        <p class="mb-3">sales@mysticvibe.in</p>
+                        <a href="mailto:info@mysticvibe.in" class="btn btn-outline-primary mt-3">Send Email</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact Info End -->
+
+
+    <!-- CTA Section -->
+    <div class="cta-section">
+        <div class="container text-center">
+            <h1 class="display-5 text-white mb-4">Begin Your Love Story at Mystic Vibe</h1>
+            <p class="text-white mb-4 col-lg-8 mx-auto fs-5">Let our team help you plan the perfect wedding. From intimate ceremonies to grand celebrations, we bring your vision to life.</p>
+            <a href="contact.html" class="btn btn-dark btn-lg px-5 py-3 me-3">Book Your Date</a>
+            <a href="gallery.html" class="btn btn-outline-light btn-lg px-5 py-3">View Gallery</a>
+        </div>
+    </div>
+    <!-- CTA End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer position-relative bg-dark text-white-50 py-5 wow fadeIn" data-wow-delay="0.2s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-6 pe-lg-5">
+                    <a href="index.html" class="navbar-brand">
+                        <h1 class="display-5 text-primary mb-0"><i class="bi bi-stars"></i> Mystic Vibe</h1>
+                    </a>
+                    <p class="mt-3">Noida's premier banquet and event venue, where every celebration finds its magic. From intimate gatherings to grand weddings, we create unforgettable experiences.</p>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-2"></i>PK - 57, Gate no. 1, Sector 122, Noida, UP 201316</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-2"></i>+91 9899 873711</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-2"></i>info@mysticvibe.in</p>
+                    <p class="mb-0"><i class="fa fa-envelope me-2"></i>sales@mysticvibe.in</p>
+                    <div class="d-flex justify-content-start mt-4">
+                        <a class="btn btn-sm-square btn-primary me-3" href="https://www.facebook.com/MysticVibeNoida" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-sm-square btn-primary me-3" href="https://www.instagram.com/mysticvibebanquetnoida122" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-sm-square btn-primary me-3" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a class="btn btn-sm-square btn-primary me-3" href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <h5 class="text-primary mb-4">Quick Links</h5>
+                            <a class="btn btn-link" href="about.html">About Us</a>
+                            <a class="btn btn-link" href="contact.html">Contact Us</a>
+                            <a class="btn btn-link" href="service.html">Our Services</a>
+                            <a class="btn btn-link" href="gallery.html">Photo Gallery</a>
+                            <a class="btn btn-link" href="testimonial.html">Testimonials</a>
+                        </div>
+                        <div class="col-sm-6">
+                            <h5 class="text-primary mb-4">Our Venues</h5>
+                            <a class="btn btn-link" href="service.html">Wedding Hall</a>
+                            <a class="btn btn-link" href="service.html">Corporate Space</a>
+                            <a class="btn btn-link" href="service.html">Religious Events</a>
+                            <a class="btn btn-link" href="service.html">Party Lawn</a>
+                            <a class="btn btn-link" href="service.html">Conference Room</a>
+                        </div>
+                        <div class="col-sm-12">
+                            <h5 class="text-primary mb-4">Operating Hours</h5>
+                            <p class="mb-1"><i class="fa fa-clock me-2"></i>In-person Tours: 10:00 AM – 9:00 PM</p>
+                            <p class="mb-0"><i class="fa fa-calendar me-2"></i>Event hours as per booking</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Copyright Start -->
+    <div class="container-fluid bg-dark text-white border-top border-secondary py-4 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom" href="#">Mystic Vibe</a> 2026, All Rights Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    Developed by <a class="border-bottom" href="#">DiziCode</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
